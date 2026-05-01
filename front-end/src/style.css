@@ -1,0 +1,155 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/*App*/
+.App{
+    background-color: #ece5dd;
+    max-height: 100px;
+    
+   
+    
+}
+/*Login form*/
+.login_title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10;
+       background: linear-gradient(to right, black, #0000ff); /* Red to blue from left to right */
+}
+
+.login_icon{
+    margin-right: 10px;
+    color: rgb(79, 190, 228);
+}
+
+.login_form{
+    display: flex;
+    justify-content: center;
+    background-image: url('assets/bluesky.jpg');
+height: 600px;
+    background-size: cover; /* Scales to cover the entire element, cropping if needed */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat;
+    padding-top: 20px;
+}
+
+.login_form input{
+    margin: 1px;
+    height: 37px;
+    width: 285px;
+    border-radius: 10px;
+    border-width: 5px;
+    border-color: lightblue;
+    font-size: 15;
+    padding-inline: 5px;
+    margin-right: 20px;
+}
+
+.login_form button {
+    width: 110px;
+    height: 50px;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 10px;
+    background-color: darkblue;
+    border-width: 0;
+    color: white;
+    margin: 1px;
+}
+
+/*Chat container*/
+
+.chats_header{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.chats_icon{
+    color: red;
+}
+
+.chats_logout{
+    color: blue;
+}
+
+/*Chatlists*/
+
+.chats_lists{
+    height: 75vh;
+    overflow-x: hidden;
+    overflow: scroll;
+}
+
+.chat_sender {
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: row;
+     margin-right: 20px;
+}
+
+.chat_sender img, 
+.chat_receiver img {
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+     padding: 3px;
+}
+
+.chat_sender p {
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 60%;
+    
+}
+
+.chat_receiver {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    margin-left: 20px;
+}
+
+.chat_receiver p {
+    padding: 10px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    max-width: 60%;
+}
+
+/*input text*/
+
+.inputtext_container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     background-color: #ece5dd;
+}
+
+.inputtext_container button {
+    width: 150px;
+    height: 65px;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 18px;
+    background-color: rgb(89, 199, 233);
+    border-width: 0;
+    color: white;
+    margin: 30px;
+}
+
+.inputtext_container textarea {
+    width: 960px;
+    height: 20px;
+    border-radius: 20px;
+    border-width: 0px;
+    padding: 40px;
+    font-size: 18px;
+    padding-left: 250px;
+    margin: 20px;
+}
